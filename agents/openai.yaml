@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blue Archive 嘴型提取"
+  short_description: "从蔚蓝档案 SD GLB 提取材质图集与原始动作嘴型事件"
+  default_prompt: "用 $blue-archive-mouth 检查我提供的蔚蓝档案 GLB，提取对应的嘴型图集与动作时序。"
